@@ -4,6 +4,8 @@ A script is also included that allows merging of Animators, Avatar Expression Pa
 
 The latest version requires Avatars 3.0 and is optimized to enable selecting blocks through the AV3 action menu.
 
+Example: https://gfycat.com/welcomeleadingghostshrimp
+
 ## Guide for users that already have an AV3 Avatar with an FX animator:
 
 Don't worry, this looks long but most of the process is very fast.
