@@ -26,4 +26,4 @@ Customizable so things like the color, how many appear, scrolling, masking, rim 
 
 Same as the dot and line shader, but draws triangles in place of polygons that bump around on the surface.
 
-Customizable so things like the color of the dots, how many appear, scrolling, masking, rim falloff, etc, are all adjustable.
+Customizable so things like the color of the triangles, how many appear, scrolling, masking, rim falloff, etc, are all adjustable.
