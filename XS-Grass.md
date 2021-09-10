@@ -19,4 +19,4 @@ Benchmarks on a GTX 1080 with the Valve Index shows the example scene reaching b
 
 6) Keep the render distance reasonable. The larger it is the less you can push the max blades up without losing performance.
 
-7) Don't put it on avatars. It'll freak out and might crash your Unity/GPU drivers. (I'd like to know why this happens, but haven't figured it out, it just doesn't like weirdly complex meshes.) However, this was made for worlds, not avatars, so it's not a supported use case. Things may break - that's on you at that point!
+7) Don't put it on avatars. It'll freak out and might crash your Unity/GPU drivers. However, this was made for worlds, not avatars, so it's not a supported use case. Things may break - that's on you at that point!
