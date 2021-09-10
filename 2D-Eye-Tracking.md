@@ -1,5 +1,3 @@
-# 2D Eye Tracking Shader
-
 This is a shader based eye tracking solution that works as an extension/plugin on top of XSToon.
 
 There are benefits to using this over the solution provided by VRChat, as it offers additional fine tuning customization that can also be controlled by animations/gestures. Additionally, eyes can be a much wider array of shapes besides a perfect sphere, avoiding the need to use hollow eye sockets with floating iris. The benefit of non-hollow eye sockets is more accurate shading, as light will hit an actual eye ball, instead of creating shadows inside a socket.
@@ -69,7 +67,7 @@ Export the main armature/model to Unity, which will now have the model without e
 On the eye mesh, apply the mirror modifier. 
 Export as a separate mesh making sure only the eye mesh is selected, 'Experimental Apply Transforms', and 'Selected Objects' is checked.
 
-## Setting up the model in Unity:
+## Setting up the shader in Unity:
 
 Drag the eye mesh into the scene hierarchy, and you'll note that the mesh is in the right spot, but without a material.
 Create a new material, and drop it onto the eye mesh.
