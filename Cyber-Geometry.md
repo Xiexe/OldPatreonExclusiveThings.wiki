@@ -1,7 +1,13 @@
 This is three shaders that provides cool effects.
 
 Here is an example that has been slightly customized with a rainbow texture and other settings:
+
 https://gfycat.com/viciousfaithfulbobwhite
+
+Here are some examples using a scrolling mask gradiant:
+* https://gfycat.com/newfalseaustraliancurlew
+* https://gfycat.com/shallowslowasiaticmouflon
+* https://gfycat.com/hollowfrayedjapanesebeetle
 
 ## Dot
 
