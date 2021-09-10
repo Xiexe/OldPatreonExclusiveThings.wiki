@@ -2,6 +2,8 @@ This is a shader that provides an effect where the polygons of your mesh can be 
 
 This is super useful for creating fancy spawn in or AFK effects or gestures in VRChat.
 
+![Geom Dissolve](https://giant.gfycat.com/DarlingSilkyElephantseal.mp4)
+
 Here is a visual example: https://gfycat.com/darlingsilkyelephantseal
 
 Three examples are provided:
