@@ -6,6 +6,7 @@ The following items were previously Patreon exlcusives and are now available to 
 * 3D Voronoi Patterns
 * Block Pen
 * Corrupted Light
+* Cyber Geometry
 * Geom Dissolve
 * Constellation
 * Slime
