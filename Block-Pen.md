@@ -28,7 +28,7 @@ Don't worry, this looks long but most of the process is very fast.
 
 ## Guide for users who are making a fresh new AV3 Avatar:
 
-1) Navigate to the Xiexe / Patreon / Avatars3 / Pen_Av3 / BlockPen / Prefab folder. 
+1) Navigate to the BlockPen / Prefab folder. 
 
 2) Place the prefab under the root of your avatar. (Parented to it.) 3) Unpack the BlockPen Prefab. (Right click -> Unpack.)
 
